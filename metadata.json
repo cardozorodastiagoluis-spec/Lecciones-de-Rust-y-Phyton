@@ -1,0 +1,8 @@
+{
+  "name": "Koda — Plataforma de Aprendizaje",
+  "description": "Plataforma educativa personal e interactiva para dominar Inglés (A1–C2), Python (20 unidades) y Rust (25 temas) con método de 7 fases, repetición espaciada SM-2 y almacenamiento local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
